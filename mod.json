@@ -1,0 +1,19 @@
+{
+  "geode": "5.11.2",
+  "gd": { "android": "2.2081", "win": "2.2081" },
+  "id": "competencia.autodash",
+  "name": "AutoDash",
+  "version": "v0.1.0",
+  "developer": "competencia",
+  "description": "Juega solo y corrige clics adelantados usando trayectoria simulada.",
+  "settings": {
+    "enabled": { "type": "bool", "name": "Mod activado", "default": true },
+    "bot": { "type": "bool", "name": "Jugar solo (bot)", "default": false },
+    "assist": { "type": "bool", "name": "Asistencia de clics", "description": "Retrasa un clic que te mataria.", "default": true },
+    "max-delay": { "type": "int", "name": "Ticks maximos de retraso", "description": "240 ticks = 1 segundo", "default": 8, "min": 1, "max": 48 },
+    "hold-length": { "type": "int", "name": "Duracion supuesta del clic (ticks)", "default": 12, "min": 1, "max": 120 },
+    "lookahead": { "type": "int", "name": "Cuanto mira adelante (ticks)", "default": 120, "min": 30, "max": 360 },
+    "interval": { "type": "int", "name": "Pensar cada N ticks", "description": "Sube esto si va lento", "default": 2, "min": 1, "max": 8 },
+    "show-path": { "type": "bool", "name": "Mostrar trayectoria", "default": true }
+  }
+}
